@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Result</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+    
+    <div class="card {{ status }}">
+        <h2>{{ message }}</h2>
+
+        {% if timestamp %}
+        <p><strong>Issued At:</strong> {{ timestamp }}</p>
+        {% endif %}
+
+        <a href="/" class="link-btn">Go Home</a>
+    </div>
+
+</div>
+
+</body>
+</html>

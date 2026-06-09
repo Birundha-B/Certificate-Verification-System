@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Verify Certificate</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+    <h1>Verify Certificate</h1>
+
+    <div class="card">
+        <form action="/verify" method="post" enctype="multipart/form-data">
+            <input type="file" name="file" required>
+            <button type="submit">Verify</button>
+        </form>
+    </div>
+
+    <a href="/" class="link-btn">Back to Upload</a>
+</div>
+
+</body>
+</html>
